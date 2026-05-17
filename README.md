@@ -1,46 +1,99 @@
-# Getting Started with Create React App
+# TukarUSDT OTC
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Platform trading USDT OTC (Over-The-Counter) yang modern dan aman. Memungkinkan pengguna untuk membeli dan menjual USDT secara peer-to-peer dengan proses cepat, kurs kompetitif, dan dukungan 24/7.
 
-## Available Scripts
+## Screenshots
+![Hero Section](screenshots/landing.png)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Fitur Utama
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Transaksi Cepat** — Proses pembayaran yang cepat dan efisien
+- **Multiple Bank** — Dukungan berbagai mitra perbankan
+- **Likuiditas Terbaik** — Volume trading yang stabil dan handal
+- **Kurs Kompetitif** — Nilai tukar terbaik di pasaran
+- **Layanan Eksklusif** — Keuntungan khusus untuk member VIP
+- **Support 24/7** — Tim siap membantu kapan saja
+- **Multi Bahasa** — Mendukung Bahasa Indonesia dan English
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+| Kategori | Teknologi |
+|---|---|
+| Framework | React 18 + TypeScript |
+| Styling | Tailwind CSS + Flowbite |
+| State | Redux Toolkit + Redux Persist |
+| Routing | React Router DOM v6 |
+| Form | Formik + Yup |
+| i18n | i18next (EN & ID) |
+| Animation | AOS (Animate On Scroll) |
+| HTTP | Axios + SWR |
+| Auth | Keycloak |
+| Export | jsPDF, XLSX, HTML2Canvas |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Instalasi & Menjalankan Lokal
 
-### `npm run build`
+```bash
+# Clone repository
+git clone https://github.com/hanjarraes/tukarusd.git
+cd tukarusd
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Install dependencies
+npm install
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Jalankan development server
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Buka [http://localhost:3000](http://localhost:3000) di browser.
 
-### `npm run eject`
+## Scripts
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+| Command | Keterangan |
+|---|---|
+| `npm start` | Jalankan development server |
+| `npm run build` | Build untuk production |
+| `npm test` | Jalankan test |
+| `npm run deploy` | Deploy ke GitHub Pages |
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Deploy ke GitHub Pages
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Project ini sudah dikonfigurasi untuk deploy ke GitHub Pages.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+```bash
+# Install gh-pages (hanya sekali)
+npm install --save-dev gh-pages
 
-## Learn More
+# Deploy
+npm run deploy
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Setelah deploy, aplikasi akan tersedia di:
+**https://hanjarraes.github.io/tukarusd**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+> Pastikan GitHub Pages sudah diaktifkan di repository settings dengan source branch `gh-pages`.
+
+## Struktur Project
+
+```
+src/
+├── assets/          # Gambar dan aset statis
+├── config/          # Konfigurasi i18n dan Redux
+├── common/          # Interface, service, slice bersama
+├── component/       # Komponen reusable (toast, dll)
+├── layout/          # Header, Footer, Content wrapper
+├── pages/           # Halaman utama
+├── section/         # Section landing page
+│   ├── feature/     # Section fitur
+│   ├── invite/      # Section cara bergabung
+│   ├── review/      # Section testimonial
+│   ├── faq/         # Section FAQ
+│   └── customer/    # Section logo customer
+├── store/           # Redux store
+└── locales/         # File terjemahan (EN & ID)
+```
+
+## Lisensi
+
+© 2024 TukarUSDT OTC. All rights reserved.

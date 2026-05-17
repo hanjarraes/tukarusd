@@ -1,7 +1,8 @@
 {
-  "name": "clone-bursa",
+  "name": "tukarusd",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://hanjarraes.github.io/tukarusd",
   "dependencies": {
     "@faker-js/faker": "^8.1.0",
     "@headlessui/react": "^1.7.17",
@@ -80,7 +81,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -118,6 +121,7 @@
     "eslint-plugin-promise": "^6.4.0",
     "eslint-plugin-react": "^7.34.3",
     "eslint-plugin-react-hooks": "^4.6.2",
+    "gh-pages": "^6.3.0",
     "prettier": "^3.0.3",
     "react-app-rewired": "^2.2.1",
     "typescript": "*"
