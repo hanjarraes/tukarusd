@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/tukarusd/static/css/main.8025e374.css",
-    "main.js": "/tukarusd/static/js/main.a3462268.js",
+    "main.js": "/tukarusd/static/js/main.6f348509.js",
     "static/js/488.d53dcf6c.chunk.js": "/tukarusd/static/js/488.d53dcf6c.chunk.js",
     "static/media/remixicon.svg?t=1734404658139": "/tukarusd/static/media/remixicon.df9902a6df13645438e1.svg",
     "static/media/remixicon.eot?t=1734404658139": "/tukarusd/static/media/remixicon.29066d810a74e994be27.eot",
@@ -19,11 +19,11 @@
     "static/media/24-hours-service.png": "/tukarusd/static/media/24-hours-service.ef426b3242ba78983fb3.png",
     "index.html": "/tukarusd/index.html",
     "main.8025e374.css.map": "/tukarusd/static/css/main.8025e374.css.map",
-    "main.a3462268.js.map": "/tukarusd/static/js/main.a3462268.js.map",
+    "main.6f348509.js.map": "/tukarusd/static/js/main.6f348509.js.map",
     "488.d53dcf6c.chunk.js.map": "/tukarusd/static/js/488.d53dcf6c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8025e374.css",
-    "static/js/main.a3462268.js"
+    "static/js/main.6f348509.js"
   ]
 }
